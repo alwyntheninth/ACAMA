@@ -1,0 +1,7 @@
+
+1. Buy a domain.
+2. Create GitHub account.
+3. Upload website files.
+4. Connect repository to Vercel.
+5. Point domain to Vercel.
+6. Add Facebook Messenger, Email and SMS integrations.
